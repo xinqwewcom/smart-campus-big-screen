@@ -1,0 +1,1 @@
+import{_ as s,b as o,d as t,f as c}from"./index-BB9-wjxZ.js";const a={},n={class:"box-404"};function r(_,e){return c(),o("div",n,[...e[0]||(e[0]=[t("h1",null,"您访问的页面超出了可视化大屏~",-1)])])}const f=s(a,[["render",r],["__scopeId","data-v-5384d92c"]]);export{f as default};

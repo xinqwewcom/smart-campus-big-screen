@@ -1,0 +1,1 @@
+import{c as e}from"./comFlyMap-mxLM7TF0.js";import{_ as o,b as s,e as c,f as t}from"./index-BB9-wjxZ.js";const a={class:"school-box flex"},_={__name:"index",setup(r){return(n,p)=>(t(),s("div",a,[c(e)]))}},m=o(_,[["__scopeId","data-v-2e917799"]]);export{m as default};
